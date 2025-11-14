@@ -1,0 +1,13 @@
+
+----------------------------------------
+           STUDENT PROFILE SYSTEM
+----------------------------------------
+Name:            Shruti Soumya
+Roll No:         2501060028
+Course:          BCA
+University:      K.R Mangalam University
+City:            Delhi
+Age:             20
+Hobby:           Singing
+----------------------------------------
+Welcome to Python Programming !
